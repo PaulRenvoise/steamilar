@@ -1,0 +1,29 @@
+[project]
+name = "steamilar"
+version = "0.1.0"
+description = "Search steam to find games using boolean query expressions with tags"
+readme = "README.md"
+requires-python = ">=3.14.0"
+dependencies = [
+    "bs4>=0.0.2",
+    "click>=8.3.0",
+    "requests>=2.32.5",
+    "rich>=14.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "flashback>=2.2.2",
+    "ruff>=0.14.4",
+]
+
+[tool.ruff]
+target-version = "py314"
+
+builtins = ["xp"]
+
+line-length = 120
+
+[tool.pyrefly]
+python-version = "3.14.0"
+ignore-missing-imports = ["*"]
